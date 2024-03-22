@@ -1,3 +1,6 @@
+## Bekijk commit history voor wat wanneer is gecodeerd
+[Commit History](https://github.com/KaanKalmi/interactive-functionality/commits/main/)
+
 De javascript voor de sdg keuze pagina (dit bevat een max selector en een counter)
 
 ```js
