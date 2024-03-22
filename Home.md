@@ -5,9 +5,9 @@ https://github.com/fdnd-agency/crossmarx/issues/18
 
 Als bedrijf wil ik een score voor een bepaalde SDG voor een bepaalde stakeholder kunnen opslaan
 
-maak invul pagina voor sdg`s (html) > twist t naar mijn huisstijl 9css) > verbeter code/ add code (js)
+maak invul pagina voor sdg`s en score pagina (html) > twist t naar mijn huisstijl (css) > verbeter code/add code (js)
 
-### Definitions of done
+## Definitions of done
 
 Deze opdracht is done als:
 - [ ] Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
