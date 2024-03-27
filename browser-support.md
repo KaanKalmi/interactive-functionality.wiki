@@ -3,3 +3,5 @@
 > Ik weet niet of dit klopt tho, ik kan filter() overal zien in mijn project?
 
 ![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/2e0499a5-280c-4699-abed-60c1d0106643)
+
+![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/f3967d59-6e38-4de9-b55a-a0628208ebf8)
