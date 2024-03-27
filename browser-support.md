@@ -1,3 +1,5 @@
 ![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fc8227c7-7a27-4a16-b69d-92c14eba391b)
 
 > Ik weet niet of dit klopt tho, ik kan filter() overal zien in mijn project?
+
+![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/2e0499a5-280c-4699-abed-60c1d0106643)
