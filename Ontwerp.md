@@ -11,3 +11,107 @@ Design gebaseerd op:
 ![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fce90e5f-cead-4074-820f-bde3d34e4566)
 
 ![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/ea70be74-1f17-4824-aeaa-9c9baac0845e)
+
+***
+
+### Interactie
+
+Interactie die ik heb gemaakt: selecteren van SDG`s (max. 5) en dit submitten naar de server voor een vervolg pagina waarbij je een score kan geven aan de SDG`s.
+
+**De code:**
+
+```html
+<h2> Select your SDG`s here</h2>
+<p id="count">0 checkboxes selected</p>
+<script defer src="script.js"></script>
+<link rel="stylesheet" href="sdg.css">
+<section class="sdg-container">
+	<form method="POST" action="/">
+		<% sdgs.forEach(function(sdg) { %>
+			<label>
+				<input type="checkbox" class="checkbox" tabindex="0" name="sdg" value="<%= sdg.number%>">
+				<img src="https://fdnd-agency.directus.app/assets/<%= sdg.icon %>" alt="<%= sdg.title %>" class="sdg">
+			</label>
+			<% }) %>
+				<input type="submit" value="Submit" class="btn">
+	</form>
+</section>
+```
+
+```css
+#count{
+    text-align: center;
+}
+
+.sdg-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 3em;
+    margin: 2em;
+}
+
+.checkbox{
+    opacity: 0;
+}
+
+.checkbox:focus + .sdg{
+    border: 2px solid var(--primary-color);
+}
+.sdg{
+    height: 175px;
+    width: 175px;
+    filter: saturate(25%);
+    margin: .2em .2em;
+}
+
+input:checked + .sdg, .sdg:hover{
+    filter: saturate(100%);
+}
+
+.btn{
+    display: block;
+    margin: auto;
+    padding: 1em;
+    width: 200px;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+```
+```js
+var checkboxes = document.querySelectorAll('input[type="checkbox"]');
+var countElement = document.getElementById('count');
+var selectedCheckboxesElement = document.getElementById('selectedCheckboxes');
+
+function countCheckedCheckboxes() {
+    return Array.from(checkboxes).filter(checkbox => checkbox.checked).length;
+}
+
+function updateCount() {
+    var count = countCheckedCheckboxes();
+    countElement.textContent = count + ' checkboxes selected';
+}
+
+checkboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', function() {
+        if (countCheckedCheckboxes() > 5) {
+            alert('You can only select 5 checkboxes at once.');
+            this.checked = false;
+        }
+        updateCount();
+        updateSelectedCheckboxes();
+    });
+});
+
+updateCount();
+updateSelectedCheckboxes();
+```
+
+**Het eindresultaat:**
