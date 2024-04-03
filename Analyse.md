@@ -1,0 +1,14 @@
+### De conventies en principes:
+blabla
+
+### Wat is mijn Progressive Enhancement?
+De selectie pagina voor SDG's is de PE. Hierbij heb ik in HTML een _core-functionality_ layer gemaakt, waarin de checkboxes gemaakt met een pictogram van de SDG's zodat het werkt op devices die geen JS of CSS supporten. 
+
+Daarna heb ik dus met CSS een _presentation layer_ gebouwd, hier heb ik dus ook de lelijke checkboxes weggehaald en de pictogram als het ware de checkbox te maken en de submit button veranderd naar de huisstijl en vergroot.
+
+Als laatst heb ik de _enhancements_ gemaakt met JS hierbij kreeg je een counter boven de checkboxes dat je geselecteerde SDG's optelde tot max.5, hierna kreeg je een error en werd de 6de unchecked.
+
+### De bronnen die ik heb gebruikt voor deze sprint:
+- [<input> types | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input)
+- [<form> element | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
+- [Progressive Enhancement | ALISTAPART](https://alistapart.com/article/understandingprogressiveenhancement/)
