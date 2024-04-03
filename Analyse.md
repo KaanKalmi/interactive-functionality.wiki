@@ -21,6 +21,6 @@ Daarna heb ik dus met CSS een _presentation layer_ gebouwd, hier heb ik dus ook 
 Als laatst heb ik de _enhancements_ gemaakt met JS hierbij kreeg je een counter boven de checkboxes dat je geselecteerde SDG's optelde tot max.5, hierna kreeg je een error en werd de 6de unchecked.
 
 ### De bronnen die ik heb gebruikt voor deze sprint:
-- [<input> types | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input)
-- [<form> element | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
+- [input types | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input)
+- [form element | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 - [Progressive Enhancement | ALISTAPART](https://alistapart.com/article/understandingprogressiveenhancement/)
