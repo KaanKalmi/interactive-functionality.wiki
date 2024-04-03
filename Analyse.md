@@ -6,7 +6,12 @@
 - De directus database updaten dmv de feedback van vorige sprint.
 
 ### De conventies en principes:
-blabla
+- Indentations bij block elements met 1 tab
+- Inline elements krijgen geen indentatie (door schrijven op dezelfde line)
+- Classnames met 2 of meer woorden krijgen een - tussen de woorden
+- JS namen zijn in camelCase
+- CSS nesting moet gebruikt worden
+- zodra een CSS bestand af is, minify het zoveel mogelijk.
 
 ### Wat is mijn Progressive Enhancement?
 De selectie pagina voor SDG's is de PE. Hierbij heb ik in HTML een _core-functionality_ layer gemaakt, waarin de checkboxes gemaakt met een pictogram van de SDG's zodat het werkt op devices die geen JS of CSS supporten. 
