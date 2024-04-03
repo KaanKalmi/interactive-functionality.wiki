@@ -16,7 +16,7 @@ Design gebaseerd op:
 
 ### Interactie
 
-Interactie die ik heb gemaakt: selecteren van SDG`s (max. 5) en dit submitten naar de server voor een vervolg pagina waarbij je een score kan geven aan de SDG`s.
+Interactie die ik heb gemaakt: selecteren van SDG's (max. 5) en dit submitten naar de server voor een vervolg pagina waarbij je een score kan geven aan de SDG's.
 
 **De code:**
 
@@ -37,6 +37,11 @@ Interactie die ik heb gemaakt: selecteren van SDG`s (max. 5) en dit submitten na
 	</form>
 </section>
 ```
+
+**Uitleg:**
+Ik heb hier een partial gemaakt voor de sdg lijst, met daarboven de `<h2>` element die uitlegt wat je moet doen (SDG's kiezen), vervolgens heb ik een `<section class="sdg-container">` gemaakt zodat ik de `<form>` kon stylen en netjes kon laten zien met css (uitleg bij de CSS). 
+
+Vervolgens heb ik voor elk SDG een `<label>`, `<input type="Checkbox">` en `<img>` gezet, hiermee kon ik dus voor alle 17 SDG's een label, checkbox en pictogram zetten op de site.
 
 ```css
 #count{
@@ -85,6 +90,10 @@ input:checked + .sdg, .sdg:hover{
     text-decoration: none;
 }
 ```
+
+**Uitleg:**
+Ik heb hier in general alleen de coloring gedaan, de submit button een andere look gegeven en de SDG pictogrammen een lagere saturatie gegeven wanneer ze niet geselecteerd waren en zodra ze geselecteerd werden kwam saturatie omhoog naar 100.
+
 ```js
 var checkboxes = document.querySelectorAll('input[type="checkbox"]');
 var countElement = document.getElementById('count');
@@ -113,5 +122,9 @@ checkboxes.forEach(checkbox => {
 updateCount();
 updateSelectedCheckboxes();
 ```
+**Uitleg:**
+Hier is de JS nog redelijk simpel gehouden, hier heb ik 3 variabelen aangemaakt waarbij ik de inputs selecteer, de geselecteerde checkboxes en de counter.
+
+Vervolgens heb ik een simpele counter gemaakt die kijkt naar welke checkboxes gechecked zijn en welke niet en die dan optelt tot max. 5 geselcteerde checkboxes, als he thoger is dan 5 krijg je een error te zien en word hij unchecked.
 
 **Het eindresultaat:**
