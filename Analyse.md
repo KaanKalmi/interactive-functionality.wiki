@@ -1,3 +1,10 @@
+### Wat ga ik proberen te maken uit de projectboard:
+
+- Als bedrijf wil ik een score voor een bepaalde SDG voor een bepaalde stakeholder kunnen opslaan
+- De ondernemer kan per SDG de impact aangeven dat het heeft op de stakeholder.
+- De ondernemer kan per stakeholder per gekozen SDG aangeven of dat een negatieve of een positieve impact is. Gebruik een schaal van -5 (heel negatief) tot +5 (heel positief).
+- De directus database updaten dmv de feedback van vorige sprint.
+
 ### De conventies en principes:
 blabla
 
