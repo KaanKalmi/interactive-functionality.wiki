@@ -128,3 +128,7 @@ Hier is de JS nog redelijk simpel gehouden, hier heb ik 3 variabelen aangemaakt 
 Vervolgens heb ik een simpele counter gemaakt die kijkt naar welke checkboxes gechecked zijn en welke niet en die dan optelt tot max. 5 geselcteerde checkboxes, als he thoger is dan 5 krijg je een error te zien en word hij unchecked.
 
 **Het eindresultaat:**
+
+<img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/1ad474f0-9e9e-417b-96d4-96ef22f949b2" width=650px>
+
+<img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/22d83786-ea7b-432f-bf27-d714e138916f" width=650px>
