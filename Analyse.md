@@ -5,7 +5,7 @@
 - De ondernemer kan per stakeholder per gekozen SDG aangeven of dat een negatieve of een positieve impact is. Gebruik een schaal van -5 (heel negatief) tot +5 (heel positief).
 - De directus database updaten dmv de feedback van vorige sprint.
 
-### De conventies en principes:
+### De conventies:
 - Indentations bij block elements met 1 tab
 - Inline elements krijgen geen indentatie (door schrijven op dezelfde line)
 - Classnames met 2 of meer woorden krijgen een - tussen de woorden
